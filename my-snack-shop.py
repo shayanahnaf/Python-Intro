@@ -1,0 +1,35 @@
+snack_name ="Chips" #str -text
+price ="1.50"       #float -decimal
+quantity ="10" #int -whole -number
+is_available="true" #bool -true or false
+print("Snack:", snack_name)
+print("Price: $" ,price)
+print("In Stock", quantity)
+print("Available?", is_available)
+
+print(type(snack_name))
+print(type(price))
+print(type(quantity))
+print(type(is_available))
+
+total="price * quantity"
+print("total value: $", total)
+print("Sale price:$", price - 0.25)
+print("Double stock", quantity * 2)
+
+
+print("Is price under 2$?", price < 2)
+print("More than 5 in stock?", quantity > 5)
+print("Is price exactly 1.50?", price==1.50)
+
+shop_name="Quick" + "" + "Bites"
+print("Shop Name:", shop_name)
+print("Letters in snack name:", len=(snack_name) )
+print("First letter:", snack_name[0])
+
+price_a="1.50"
+price-b="temp"
+
+print("After", price_a, "and"
+      , price_b)
+
